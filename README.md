@@ -14,7 +14,7 @@ I am an 20-year-old full-stack web developer.
 ### Skills
 [![My Skills](https://skillicons.dev/icons?i=html,css,sass,bootstrap,tailwindcss,js,nodejs,react,php,laravel,mysql,postgres,py,cs,cpp&theme=dark)](https://skillicons.dev)
 
-### Learning 👀
+### Learning
 [![Learning](https://skillicons.dev/icons?i=go&theme=dark)](https://skillicons.dev)
 
 ## My package(s)
